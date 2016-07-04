@@ -15,6 +15,8 @@ TODO
   * Display information on the side instead of inside panels
   * Request loader
   * Changeable markercluster radius
+  * Dynamic filter on result (toggle icons by keywords)
+  * Custom icon for keywords
 
 * DB
   * Keep an eye on new datasets
