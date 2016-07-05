@@ -11,12 +11,13 @@ TODO
   * Stop/kill request
   * Timeout request
 
-* UX
+* UX/UI
   * Display information on the side instead of inside panels
   * Request loader
   * Changeable markercluster radius
   * Dynamic filter on result (toggle icons by keywords)
   * Custom icon for keywords
+  * Full french
 
 * DB
   * Keep an eye on new datasets
