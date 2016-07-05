@@ -19,5 +19,6 @@ TODO
   * Custom icon for keywords
   * Full french
 
-* DB
+* Datasets
   * Keep an eye on new datasets
+  * Build a new dataset with combined sources 
